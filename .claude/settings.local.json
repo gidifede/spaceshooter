@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ansimuz.itch.io)",
+      "Bash(curl:*)",
+      "Bash(DOWNLOAD_URL=\"https://ansimuz.itch.io/spaceship-shooter-environment/download/eyJleHBpcmVzIjoxNzcxMDgyOTI2LCJpZCI6NjQ4MzN9%2e2ceUtxoPLHUywN6YiKhb8MtHRks%3d\")",
+      "Bash(node:*)",
+      "WebFetch(domain:localhost)"
+    ]
+  }
+}
